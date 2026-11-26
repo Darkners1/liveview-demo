@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Live View — фотостудія, Кропивницький</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:#f6f1ea;color:#2b2420;font:17px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}img,svg{display:block;max-width:100%}
+:root{--a:#c2573a;--ink:#2b2420;--mut:#7a6c63;--card:#fffaf4;--line:#e6dbcf;--r:16px}
+.draft{font:13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px;background:#ffe27a;color:#222}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(246,241,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font:700 26px/1 'Cormorant Garamond',serif;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+.logo i:after{content:"";width:10px;height:10px;border-radius:50%;background:#e8553f}
+nav a{text-decoration:none;margin-left:18px;font-weight:600;font-size:15px}nav a.btn{margin-left:18px}
+@media(max-width:760px){nav a:not(.btn){display:none}}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;border:0;cursor:pointer}
+.btn.alt{background:var(--a)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 0 40px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:32px}}
+.kick{text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700;color:var(--a);margin:0 0 10px}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.05;margin:0}
+h1{font-size:clamp(42px,6vw,72px);font-weight:600}h2{font-size:clamp(34px,4.5vw,50px);font-weight:600;margin-bottom:18px}h3{font-size:28px;font-weight:600}
+.lead{font-size:19px;color:var(--mut);max-width:520px;margin:18px 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.art{aspect-ratio:4/5;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(60,30,20,.45)}
+section{padding:56px 0}
+.halls{display:grid;grid-template-columns:1fr 1fr;gap:22px}@media(max-width:760px){.halls{grid-template-columns:1fr}}
+.hall{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.hall .pic{aspect-ratio:16/10;position:relative}
+.hall .pic small{position:absolute;right:12px;bottom:10px;background:rgba(255,255,255,.85);border-radius:999px;padding:3px 10px;font-size:12px}
+.hall .tx{padding:20px 22px 24px}.hall ul{margin:10px 0 0;padding-left:18px;color:var(--mut)}
+.price{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--line);margin-top:16px;padding-top:12px;font-weight:700}
+.price span{color:var(--mut);font-weight:600;font-size:14px}
+.bgs{display:flex;gap:10px;flex-wrap:wrap}.bg{width:92px}.bg div{height:110px;border-radius:12px;border:1px solid var(--line)}.bg span{display:block;font-size:13px;margin-top:6px;color:var(--mut)}
+.alt-sec{background:#efe6db}
+.cal{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.cal iframe{display:block;width:100%;height:520px;border:0}
+.note{font-size:14px;color:var(--mut);margin-top:10px}
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}@media(max-width:860px){.feat{grid-template-columns:1fr 1fr}}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}.feat b{display:block;font-size:17px;margin-bottom:4px}.feat p{margin:0;color:var(--mut);font-size:15px}
+.rules{columns:2;gap:40px;padding-left:18px;color:var(--mut)}@media(max-width:760px){.rules{columns:1}}.rules li{margin-bottom:8px;break-inside:avoid}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}@media(max-width:860px){.book{grid-template-columns:1fr}}
+form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.row2{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea,button{font:inherit;font-size:16px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;color:inherit}
+.err{color:#c0392b;font-size:14px;min-height:1em}.ok{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:#e9f5ea;border-left:4px solid #3d8b4a}.ok.show{display:block}
+:focus-visible{outline:3px solid #ffbf00;outline-offset:2px}
+footer{background:var(--ink);color:#e9dfd5;padding:36px 0}footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+footer a{text-decoration:none;font-weight:700}
+</style></head><body>
+<div class="draft">Демо-концепт, не офіційний сайт студії. Підготовлено як приклад, видалимо за першим проханням</div>
+<header class="top"><div class="wrap"><span class="logo"><i></i>Live View</span>
+<nav><a href="#halls">Зали</a><a href="#cal">Вільні години</a><a href="#rules">Правила</a><a href="#book" class="btn">Забронювати</a></nav></div></header>
+
+<main>
+<div class="wrap hero">
+<div><p class="kick">Інтер'єрна фотостудія · Кропивницький</p>
+<h1>Два зали, десятки фонів і вільні години — одразу на екрані</h1>
+<p class="lead">Оберіть зал, подивіться вільний час і забронюйте без переписки. Підходить для портретів, сімейних, newborn, контенту та відео.</p>
+<a class="btn alt" href="#book">Забронювати зал</a> &nbsp; <a class="btn" href="#cal">Вільні години</a>
+<ul class="chips"><li>7 000+ підписників</li><li>Pet friendly 🐶</li><li>Є укриття</li><li>Майстер-класи</li></ul></div>
+<div class="art"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7d9"/><stop offset="1" stop-color="#e2cdb6"/></linearGradient>
+<radialGradient id="l" cx=".72" cy=".2" r=".7"><stop offset="0" stop-color="#fff7e8" stop-opacity=".95"/><stop offset="1" stop-color="#fff7e8" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="500" fill="url(#w)"/><rect x="0" y="360" width="400" height="140" fill="#cdb59b"/>
+<path d="M0 360 Q200 330 400 360" fill="none" stroke="#bda385" stroke-width="2"/>
+<rect x="250" y="60" width="110" height="150" rx="6" fill="#fdfaf5" stroke="#d8c5b0" stroke-width="3"/><line x1="305" y1="60" x2="305" y2="210" stroke="#d8c5b0" stroke-width="3"/><line x1="250" y1="135" x2="360" y2="135" stroke="#d8c5b0" stroke-width="3"/>
+<rect width="400" height="500" fill="url(#l)"/>
+<path d="M70 360 v-120 q0 -20 20 -20 h90 q20 0 20 20 v120" fill="#8a4b3a"/><rect x="62" y="300" width="146" height="34" rx="12" fill="#a65a44"/>
+<g transform="translate(300 240)"><line x1="0" y1="0" x2="-30" y2="120" stroke="#2b2420" stroke-width="4"/><line x1="0" y1="0" x2="30" y2="120" stroke="#2b2420" stroke-width="4"/><line x1="0" y1="0" x2="0" y2="120" stroke="#2b2420" stroke-width="4"/>
+<rect x="-26" y="-34" width="52" height="34" rx="6" fill="#2b2420"/><circle cx="0" cy="-17" r="10" fill="#e8553f"/></g>
+<g transform="translate(40 90)"><circle r="34" fill="#fff" opacity=".7"/><path d="M-18 -4 a18 18 0 0 1 36 0 q0 14 -18 30 q-18 -16 -18 -30z" fill="#e8553f" opacity=".85"/></g>
+</svg></div>
+</div>
+
+<section id="halls"><div class="wrap"><p class="kick">Простір</p><h2>Зали студії</h2>
+<div class="halls">
+<div class="hall"><div class="pic"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#f7f4ef"/><path d="M0 180 Q200 120 400 180 V250 H0z" fill="#ece6dd"/><circle cx="320" cy="60" r="90" fill="#fff" opacity=".6"/></svg><small>тут ваше фото</small></div>
+<div class="tx"><h3>Зал 1 · Циклорама</h3><ul><li>Біла циклорама для портретів, каталогу, відео</li><li>Імпульсне й постійне світло</li><li>Гримерка та дзеркало</li></ul>
+<div class="price">від ___ грн / год <span>ціну вкажемо вашу</span></div></div></div>
+<div class="hall"><div class="pic"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#e9dccb"/><rect x="40" y="120" width="140" height="90" rx="14" fill="#9b5a45"/><rect x="250" y="40" width="90" height="120" fill="#fbf6ee" stroke="#d3bfa8" stroke-width="3"/><rect y="210" width="400" height="40" fill="#cbb398"/></svg><small>тут ваше фото</small></div>
+<div class="tx"><h3>Зал 2 · Інтер'єр</h3><ul><li>Затишні локації, сезонний декор</li><li>Новорічна локація вже готова</li><li>Реквізит для сімейних і newborn зйомок</li></ul>
+<div class="price">від ___ грн / год <span>ціну вкажемо вашу</span></div></div></div>
+</div>
+<h3 style="margin:36px 0 14px">Паперові фони</h3>
+<div class="bgs">
+<div class="bg"><div style="background:#f4f1ec"></div><span>Білий</span></div>
+<div class="bg"><div style="background:#2b2b2e"></div><span>Чорний</span></div>
+<div class="bg"><div style="background:#c9b39a"></div><span>Беж</span></div>
+<div class="bg"><div style="background:#8fa3b8"></div><span>Блакитний</span></div>
+<div class="bg"><div style="background:#b5513c"></div><span>Теракота</span></div>
+<div class="bg"><div style="background:#e7b8b0"></div><span>Пудра</span></div>
+<div class="bg"><div style="background:#6f7d5c"></div><span>Олива</span></div>
+</div><p class="note">Повний список фонів і обладнання підставимо з ваших сторіз.</p></div></section>
+
+<section id="cal" class="alt-sec"><div class="wrap"><p class="kick">Онлайн</p><h2>Вільні години</h2>
+<div class="cal"><iframe title="Календар бронювань" loading="lazy" src="https://calendar.google.com/calendar/embed?src=liveviewstudia%40gmail.com&ctz=Europe%2FKiev&mode=WEEK&showTitle=0&showPrint=0&showCalendars=0&showTz=0"></iframe></div>
+<p class="note">Це ваш календар з шапки Instagram — тут він стоїть поруч із залами й цінами, і людина одразу бачить вільний час.</p></div></section>
+
+<section><div class="wrap"><div class="feat">
+<div><b>Pet friendly</b><p>Можна приходити з улюбленцями.</p></div>
+<div><b>Є укриття</b><p>Зйомка не зірветься через тривогу.</p></div>
+<div><b>Фотографам</b><p>Зручні умови для регулярної співпраці.</p></div>
+<div><b>Майстер-класи</b><p>Навчання та події в студії.</p></div>
+</div></div></section>
+
+<section id="rules"><div class="wrap"><p class="kick">Перед зйомкою</p><h2>Правила студії</h2>
+<ul class="rules"><li>Бронювання — після передоплати</li><li>Час оренди включає збори та прибирання</li><li>Перенесення — заздалегідь</li><li>Змінне взуття або бахіли</li><li>Бережне ставлення до реквізиту</li><li>Тексти правил підставимо ваші</li></ul></div></section>
+
+<section id="book" class="alt-sec"><div class="wrap book">
+<div><p class="kick">Бронювання</p><h2>Забронювати зал</h2><p class="lead" style="margin-top:0">Залиште заявку — адміністратор підтвердить час. У готовому сайті заявка приходить у Telegram студії.</p>
+<p><b>📍 вул. Ельворті, 5 (Акустика)</b><br><a href="tel:+380507675978">+380 50 767 59 78</a> · <a href="https://www.google.com/maps/search/?api=1&query=Live+View+фотостудія+Ельворті+5+Кропивницький">карта</a></p></div>
+<div><form id="f" novalidate>
+<div class="row2"><label>Ім'я<input id="nm" autocomplete="given-name"></label><label>Телефон<input id="ph" type="tel" inputmode="tel" placeholder="+380" autocomplete="tel"></label></div>
+<div class="row2"><label>Зал<select id="hall"><option>Зал 1 · Циклорама</option><option>Зал 2 · Інтер'єр</option><option>Ще не знаю</option></select></label><label>Дата<input id="dt" type="date"></label></div>
+<div class="row2"><label>Час<input id="tm" type="time" step="1800"></label><label>Тривалість<select><option>1 година</option><option>2 години</option><option>3+ години</option></select></label></div>
+<label>Коментар<textarea id="cm" placeholder="Тип зйомки, кількість людей, фон"></textarea></label>
+<div class="err" id="er" role="alert"></div><button class="btn alt" type="submit">Надіслати заявку</button>
+<div class="ok" id="ok" role="status"></div></form></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span class="logo" style="color:#fff"><i style="background:#fff"></i>Live View</span><span>вул. Ельворті, 5 · Кропивницький</span><a href="tel:+380507675978">+380 50 767 59 78</a></div></footer>
+<script>{const f=document.getElementById('f'),ok=document.getElementById('ok'),er=document.getElementById('er');
+f.addEventListener('submit',e=>{e.preventDefault();const nm=document.getElementById('nm').value.trim(),ph=document.getElementById('ph').value;
+if(!nm){er.textContent='Вкажіть ім’я';return}if(ph.replace(/\D/g,'').length<10){er.textContent='Перевірте номер телефону';return}
+er.textContent='';ok.textContent='Дякуємо, '+nm+'! Це демо: у готовому сайті заявка прийде студії в Telegram, а вам підтвердять бронь.';ok.classList.add('show');f.reset();});}</script>
+</body></html>
