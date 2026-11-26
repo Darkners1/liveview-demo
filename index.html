@@ -38,34 +38,38 @@ section{padding:56px 0}
 .price span{color:var(--mut);font-weight:600;font-size:14px}
 .bgs{display:flex;gap:10px;flex-wrap:wrap}.bg{width:92px}.bg div{height:110px;border-radius:12px;border:1px solid var(--line)}.bg span{display:block;font-size:13px;margin-top:6px;color:var(--mut)}
 .alt-sec{background:#efe6db}
-.cal{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.cal iframe{display:block;width:100%;height:520px;border:0}
 .note{font-size:14px;color:var(--mut);margin-top:10px}
 .feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}@media(max-width:860px){.feat{grid-template-columns:1fr 1fr}}
 .feat div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}.feat b{display:block;font-size:17px;margin-bottom:4px}.feat p{margin:0;color:var(--mut);font-size:15px}
 .rules{columns:2;gap:40px;padding-left:18px;color:var(--mut)}@media(max-width:760px){.rules{columns:1}}.rules li{margin-bottom:8px;break-inside:avoid}
-.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}@media(max-width:860px){.book{grid-template-columns:1fr}}
-form{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.row2{grid-template-columns:1fr}}
-label{display:grid;gap:6px;font-weight:600;font-size:15px}
 input,select,textarea,button{font:inherit;font-size:16px}
 input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;color:inherit}
 .err{color:#c0392b;font-size:14px;min-height:1em}.ok{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:#e9f5ea;border-left:4px solid #3d8b4a}.ok.show{display:block}
 :focus-visible{outline:3px solid #ffbf00;outline-offset:2px}
 footer{background:var(--ink);color:#e9dfd5;padding:36px 0}footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
 footer a{text-decoration:none;font-weight:700}
+.bk{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:start;margin-top:22px}@media(max-width:860px){.bk{grid-template-columns:1fr}}
+.bk-l,.bk-r{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}.tabs button{flex:1;min-height:44px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:#fff;font-weight:700;cursor:pointer}.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:12px}.days button{flex:0 0 56px;display:flex;flex-direction:column;align-items:center;padding:8px 0;border-radius:12px;border:2px solid var(--line);background:#fff;cursor:pointer;line-height:1.2}.days button b{font-size:18px}.days button small{color:var(--mut);font-size:11px}.days button.on{background:var(--a);border-color:var(--a);color:#fff}.days button.on small{color:#fff}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}@media(max-width:480px){.slots{grid-template-columns:repeat(3,1fr)}}
+.slots button{min-height:46px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:600;cursor:pointer}.slots button.s{background:var(--a);border-color:var(--a);color:#fff}.slots button.b{background:#eee7de;color:#b0a498;text-decoration:line-through;cursor:not-allowed}
+.leg{display:flex;gap:16px;margin-top:12px;font-size:13px;color:var(--mut)}.leg i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px;border:2px solid var(--line);background:#fff}.leg i.s{background:var(--a);border-color:var(--a)}.leg i.b{background:#eee7de}
+.sum{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin-bottom:12px;color:var(--ink)}
+.bk-r label{display:block;margin-bottom:10px;font-weight:600;font-size:14px}.bk-r input,.bk-r textarea{margin-top:4px}
+.mine{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.mine button{border:0;background:none;color:var(--a);font-weight:700;cursor:pointer}
 </style></head><body>
-<div class="draft">Демо-концепт, не офіційний сайт студії. Підготовлено як приклад, видалимо за першим проханням</div>
+<div class="draft">Демо-концепт для студії Live View, не офіційний сайт. Видалимо за першим проханням</div>
 <header class="top"><div class="wrap"><span class="logo"><i></i>Live View</span>
-<nav><a href="#halls">Зали</a><a href="#cal">Вільні години</a><a href="#rules">Правила</a><a href="#book" class="btn">Забронювати</a></nav></div></header>
+<nav><a href="#halls">Зали</a><a href="#book">Запис</a><a href="#rules">Правила</a><a href="#book" class="btn">Обрати час</a></nav></div></header>
 
 <main>
 <div class="wrap hero">
-<div><p class="kick">Інтер'єрна фотостудія · Кропивницький</p>
-<h1>Два зали, десятки фонів і вільні години — одразу на екрані</h1>
-<p class="lead">Оберіть зал, подивіться вільний час і забронюйте без переписки. Підходить для портретів, сімейних, newborn, контенту та відео.</p>
-<a class="btn alt" href="#book">Забронювати зал</a> &nbsp; <a class="btn" href="#cal">Вільні години</a>
-<ul class="chips"><li>7 000+ підписників</li><li>Pet friendly 🐶</li><li>Є укриття</li><li>Майстер-класи</li></ul></div>
+<div><p class="kick">Фотостудія · Кропивницький</p>
+<h1>Забронюйте зал для зйомки онлайн</h1>
+<p class="lead">Два зали з різним інтер'єром. Оберіть день і години, одразу видно, що вільно.</p>
+<a class="btn alt" href="#book">Обрати час</a>
+<ul class="chips"><li>7 000+ підписників</li><li>Можна з улюбленцями</li><li>Є укриття</li><li>Майстер-класи</li></ul></div>
 <div class="art"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
 <defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7d9"/><stop offset="1" stop-color="#e2cdb6"/></linearGradient>
 <radialGradient id="l" cx=".72" cy=".2" r=".7"><stop offset="0" stop-color="#fff7e8" stop-opacity=".95"/><stop offset="1" stop-color="#fff7e8" stop-opacity="0"/></radialGradient></defs>
@@ -84,10 +88,10 @@ footer a{text-decoration:none;font-weight:700}
 <div class="halls">
 <div class="hall"><div class="pic"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#f7f4ef"/><path d="M0 180 Q200 120 400 180 V250 H0z" fill="#ece6dd"/><circle cx="320" cy="60" r="90" fill="#fff" opacity=".6"/></svg><small>тут ваше фото</small></div>
 <div class="tx"><h3>Зал 1 · Циклорама</h3><ul><li>Біла циклорама для портретів, каталогу, відео</li><li>Імпульсне й постійне світло</li><li>Гримерка та дзеркало</li></ul>
-<div class="price">від ___ грн / год <span>ціну вкажемо вашу</span></div></div></div>
+<div class="price"><span>ціну вкажете ви</span></div></div></div>
 <div class="hall"><div class="pic"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><rect width="400" height="250" fill="#e9dccb"/><rect x="40" y="120" width="140" height="90" rx="14" fill="#9b5a45"/><rect x="250" y="40" width="90" height="120" fill="#fbf6ee" stroke="#d3bfa8" stroke-width="3"/><rect y="210" width="400" height="40" fill="#cbb398"/></svg><small>тут ваше фото</small></div>
 <div class="tx"><h3>Зал 2 · Інтер'єр</h3><ul><li>Затишні локації, сезонний декор</li><li>Новорічна локація вже готова</li><li>Реквізит для сімейних і newborn зйомок</li></ul>
-<div class="price">від ___ грн / год <span>ціну вкажемо вашу</span></div></div></div>
+<div class="price"><span>ціну вкажете ви</span></div></div></div>
 </div>
 <h3 style="margin:36px 0 14px">Паперові фони</h3>
 <div class="bgs">
@@ -100,9 +104,28 @@ footer a{text-decoration:none;font-weight:700}
 <div class="bg"><div style="background:#6f7d5c"></div><span>Олива</span></div>
 </div><p class="note">Повний список фонів і обладнання підставимо з ваших сторіз.</p></div></section>
 
-<section id="cal" class="alt-sec"><div class="wrap"><p class="kick">Онлайн</p><h2>Вільні години</h2>
-<div class="cal"><iframe title="Календар бронювань" loading="lazy" src="https://calendar.google.com/calendar/embed?src=liveviewstudia%40gmail.com&ctz=Europe%2FKiev&mode=WEEK&showTitle=0&showPrint=0&showCalendars=0&showTz=0"></iframe></div>
-<p class="note">Це ваш календар з шапки Instagram — тут він стоїть поруч із залами й цінами, і людина одразу бачить вільний час.</p></div></section>
+<section id="book" class="alt-sec"><div class="wrap"><p class="kick">Онлайн-запис</p><h2>Забронювати зал</h2>
+<p class="lead" style="margin-top:0">Оберіть зал, день і години — вільний час видно одразу. Без дзвінків і переписки.</p>
+<div class="bk">
+<div class="bk-l">
+<div class="tabs" id="tabs"><button class="on" data-h="0">Зал 1 · Циклорама</button><button data-h="1">Зал 2 · Інтер'єр</button></div>
+<div class="days" id="days"></div>
+<div class="slots" id="slots"></div>
+<div class="leg"><span><i class="f"></i>вільно</span><span><i class="s"></i>обрано</span><span><i class="b"></i>зайнято</span></div>
+</div>
+<div class="bk-r">
+<div class="sum" id="sum">Оберіть години в таблиці</div>
+<label>Ім'я<input id="nm" autocomplete="given-name"></label>
+<label>Телефон<input id="ph" type="tel" inputmode="tel" placeholder="+380" autocomplete="tel"></label>
+<label>Коментар<textarea id="cm" placeholder="Тип зйомки, кількість людей, фон"></textarea></label>
+<div class="err" id="er" role="alert"></div>
+<button class="btn alt" id="go" type="button" style="width:100%">Забронювати</button>
+<div class="ok" id="ok" role="status"></div>
+<div id="my"></div>
+<p class="note">Демо: бронь зберігається лише у вашому браузері. У готовому сайті записи йдуть в єдину базу, а студії — сповіщення в Telegram.</p>
+</div></div>
+<p style="margin-top:22px"><b>📍 вул. Ельворті, 5 (Акустика)</b> · <a href="tel:+380507675978">+380 50 767 59 78</a> · <a href="https://www.google.com/maps/search/?api=1&query=Live+View+фотостудія+Ельворті+5+Кропивницький">карта</a></p>
+</div></section>
 
 <section><div class="wrap"><div class="feat">
 <div><b>Pet friendly</b><p>Можна приходити з улюбленцями.</p></div>
@@ -114,21 +137,34 @@ footer a{text-decoration:none;font-weight:700}
 <section id="rules"><div class="wrap"><p class="kick">Перед зйомкою</p><h2>Правила студії</h2>
 <ul class="rules"><li>Бронювання — після передоплати</li><li>Час оренди включає збори та прибирання</li><li>Перенесення — заздалегідь</li><li>Змінне взуття або бахіли</li><li>Бережне ставлення до реквізиту</li><li>Тексти правил підставимо ваші</li></ul></div></section>
 
-<section id="book" class="alt-sec"><div class="wrap book">
-<div><p class="kick">Бронювання</p><h2>Забронювати зал</h2><p class="lead" style="margin-top:0">Залиште заявку — адміністратор підтвердить час. У готовому сайті заявка приходить у Telegram студії.</p>
-<p><b>📍 вул. Ельворті, 5 (Акустика)</b><br><a href="tel:+380507675978">+380 50 767 59 78</a> · <a href="https://www.google.com/maps/search/?api=1&query=Live+View+фотостудія+Ельворті+5+Кропивницький">карта</a></p></div>
-<div><form id="f" novalidate>
-<div class="row2"><label>Ім'я<input id="nm" autocomplete="given-name"></label><label>Телефон<input id="ph" type="tel" inputmode="tel" placeholder="+380" autocomplete="tel"></label></div>
-<div class="row2"><label>Зал<select id="hall"><option>Зал 1 · Циклорама</option><option>Зал 2 · Інтер'єр</option><option>Ще не знаю</option></select></label><label>Дата<input id="dt" type="date"></label></div>
-<div class="row2"><label>Час<input id="tm" type="time" step="1800"></label><label>Тривалість<select><option>1 година</option><option>2 години</option><option>3+ години</option></select></label></div>
-<label>Коментар<textarea id="cm" placeholder="Тип зйомки, кількість людей, фон"></textarea></label>
-<div class="err" id="er" role="alert"></div><button class="btn alt" type="submit">Надіслати заявку</button>
-<div class="ok" id="ok" role="status"></div></form></div>
-</div></section>
 </main>
 <footer><div class="wrap"><span class="logo" style="color:#fff"><i style="background:#fff"></i>Live View</span><span>вул. Ельворті, 5 · Кропивницький</span><a href="tel:+380507675978">+380 50 767 59 78</a></div></footer>
-<script>{const f=document.getElementById('f'),ok=document.getElementById('ok'),er=document.getElementById('er');
-f.addEventListener('submit',e=>{e.preventDefault();const nm=document.getElementById('nm').value.trim(),ph=document.getElementById('ph').value;
-if(!nm){er.textContent='Вкажіть ім’я';return}if(ph.replace(/\D/g,'').length<10){er.textContent='Перевірте номер телефону';return}
-er.textContent='';ok.textContent='Дякуємо, '+nm+'! Це демо: у готовому сайті заявка прийде студії в Telegram, а вам підтвердять бронь.';ok.classList.add('show');f.reset();});}</script>
+<script>{
+const $=id=>document.getElementById(id),HALLS=['Зал 1 · Циклорама',"Зал 2 · Інтер'єр"],H0=10,H1=22,KEY='lv_demo_bookings';
+const DN=['нд','пн','вт','ср','чт','пт','сб'],MN=['січ','лют','бер','кві','тра','чер','лип','сер','вер','жов','лис','гру'];
+let hall=0,day=0,sel=[],ls=[];
+try{ls=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ls))}catch(e){}};
+const dates=[...Array(14)].map((_,i)=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);return d});
+const iso=d=>d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+const busyFake=(h,d,t)=>{const n=(d.getDate()*7+d.getMonth()*5+h*11+t*13)%10;return n<3||(d.getDay()%6==0&&t>=12&&t<=17&&n<6)};
+const isBusy=(t)=>busyFake(hall,dates[day],t)||ls.some(x=>x.h==hall&&x.d==iso(dates[day])&&t>=x.t&&t<x.t+x.n);
+const hh=t=>String(t).padStart(2,'0')+':00';
+function rDays(){$('days').innerHTML=dates.map((d,i)=>'<button class="'+(i==day?'on':'')+'" data-i="'+i+'"><small>'+DN[d.getDay()]+'</small><b>'+d.getDate()+'</b><small>'+MN[d.getMonth()]+'</small></button>').join('')}
+function rSlots(){let o='';for(let t=H0;t<H1;t++){const b=isBusy(t),s=sel.includes(t);o+='<button class="'+(b?'b':s?'s':'f')+'" data-t="'+t+'"'+(b?' disabled':'')+'>'+hh(t)+'</button>'}$('slots').innerHTML=o;rSum()}
+function rSum(){const e=$('sum');if(!sel.length){e.textContent='Оберіть години в таблиці';return}
+const a=Math.min(...sel),z=Math.max(...sel)+1,d=dates[day];e.innerHTML='<b>'+HALLS[hall]+'</b><br>'+d.getDate()+' '+MN[d.getMonth()]+', '+hh(a)+'–'+hh(z)+' · '+(z-a)+' год'}
+function rMy(){const m=ls;$('my').innerHTML=m.length?'<h3 style="margin:18px 0 8px;font-size:18px">Ваші бронювання</h3>'+m.map((x,i)=>'<div class="mine"><span>'+HALLS[x.h]+' · '+x.l+'</span><button data-del="'+i+'">скасувати</button></div>').join(''):''}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;hall=+b.dataset.h;sel=[];[...$('tabs').children].forEach(c=>c.classList.toggle('on',c==b));rSlots()};
+$('days').onclick=e=>{const b=e.target.closest('button');if(!b)return;day=+b.dataset.i;sel=[];rDays();rSlots()};
+$('slots').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const t=+b.dataset.t;
+if(!sel.length)sel=[t];else{const a=Math.min(...sel),z=Math.max(...sel);if(t==a-1||t==z+1)sel.push(t);else if(sel.includes(t)&&(t==a||t==z))sel=sel.filter(x=>x!=t);else sel=[t]}
+rSlots()};
+$('my').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;ls.splice(+b.dataset.del,1);save();rMy();rSlots()};
+$('go').onclick=()=>{const er=$('er'),ok=$('ok'),nm=$('nm').value.trim(),ph=$('ph').value;ok.classList.remove('show');
+if(!sel.length){er.textContent='Оберіть вільні години';return}if(!nm){er.textContent='Вкажіть ім’я';return}if(ph.replace(/\D/g,'').length<10){er.textContent='Перевірте номер телефону';return}
+er.textContent='';const a=Math.min(...sel),n=sel.length,d=dates[day];
+ls.push({h:hall,d:iso(d),t:a,n:n,l:d.getDate()+' '+MN[d.getMonth()]+', '+hh(a)+'–'+hh(a+n)});save();
+ok.textContent='Готово, '+nm+'! '+HALLS[hall]+', '+d.getDate()+' '+MN[d.getMonth()]+', '+hh(a)+'–'+hh(a+n)+'. Студія отримала сповіщення (у демо — умовно).';ok.classList.add('show');sel=[];rSlots();rMy()};
+rDays();rSlots();rMy();}</script>
 </body></html>
